@@ -1,9 +1,13 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banniere-nuit.svg">
-    <img alt="Cheicknè Kanouté, in letters standing in the dunes of the Sahara. A milestone shows the number of profile views" src="./assets/banniere-jour.svg" width="880">
+    <img alt="Cheicknè Kanouté, in letters standing in the dunes of the Sahara" src="./assets/banniere-jour.svg" width="880">
   </picture>
   <img src="https://komarev.com/ghpvc/?username=ckan-cheick&style=pixel" width="1" height="1" alt="">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dckan-cheick&amp;query=%2F%2F*%5Blocal-name()%3D%27text%27%5D%5Blast()%5D&amp;label=PROFILE%20VIEWS&amp;labelColor=000000&amp;color=000000&amp;style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTIgNEM2IDQgMiA5IC42IDEyIDIgMTUgNiAyMCAxMiAyMHMxMC01IDExLjQtOEMyMiA5IDE4IDQgMTIgNFptMCAxM2E1IDUgMCAxIDEgMC0xMCA1IDUgMCAwIDEgMCAxMFptMC0yLjZhMi40IDIuNCAwIDEgMCAwLTQuOCAyLjQgMi40IDAgMCAwIDAgNC44WiIvPjwvc3ZnPg%3D%3D" height="36" alt="Profile views, live count">
 </p>
 
 ## Who I am
