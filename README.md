@@ -1,21 +1,27 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banniere-nuit.svg">
-    <img alt="Cheicknè Kanouté, en lettres plantées dans les dunes du Sahara" src="./assets/banniere-jour.svg" width="880">
+    <img alt="Cheicknè Kanouté, in letters standing in the dunes of the Sahara" src="./assets/banniere-jour.svg" width="880">
   </picture>
 </p>
 
-## Qui suis-je
+## Who I am
 
-Je suis **développeur full-stack et mobile** à Bamako, au Mali. Je construis des **plateformes SaaS**, des **applications mobiles** et des sites qui règlent des problèmes concrets : se repérer dans Bamako, vendre en ligne avec Wave ou Orange Money, gérer une agence de véhicules.
+I’m a **full-stack and mobile developer** based in Bamako, Mali. I build **SaaS platforms**, **mobile apps** and websites that solve everyday problems: finding your way around Bamako, selling online with Wave or Orange Money, running a car sales and rental agency.
 
-Je conçois aussi des **agents IA** avec **LangChain** et **LangGraph**, reliés à de vrais outils grâce au protocole **MCP**. Je prends un projet en entier : l’architecture, l’API, l’interface et la mise en production.
+I also build **AI agents** with **LangChain** and **LangGraph**, connected to real tools through **MCP**. I take projects from end to end: architecture, API, interface and deployment.
 
-[Portfolio](https://cheickdev.vercel.app) · [TikTok](https://www.tiktok.com/@cheick.dev223)
+## Find me
 
-## Compétences
+<p>
+  <a href="https://cheickdev.vercel.app"><img src="./assets/link-portfolio.svg" width="262" alt="Portfolio: cheickdev.vercel.app"></a>
+  <a href="https://x.com/ckan_cheick"><img src="./assets/link-x.svg" width="262" alt="X: @ckan_cheick"></a>
+  <a href="https://www.tiktok.com/@cheick.dev223"><img src="./assets/link-tiktok.svg" width="262" alt="TikTok: @cheick.dev223"></a>
+</p>
 
-### Interfaces web
+## Skills
+
+### Web
 
 <p>
   <img src="./assets/logo-nextjs.svg" width="88" alt="Next.js" title="Next.js">
@@ -35,7 +41,7 @@ Je conçois aussi des **agents IA** avec **LangChain** et **LangGraph**, reliés
   <img src="./assets/logo-pwa.svg" width="88" alt="PWA" title="PWA">
 </p>
 
-### Serveur et données
+### Backend and data
 
 <p>
   <img src="./assets/logo-nestjs.svg" width="88" alt="NestJS" title="NestJS">
@@ -48,7 +54,7 @@ Je conçois aussi des **agents IA** avec **LangChain** et **LangGraph**, reliés
   <img src="./assets/logo-docker.svg" width="88" alt="Docker" title="Docker">
 </p>
 
-### IA et agents
+### AI and agents
 
 <p>
   <img src="./assets/logo-langchain.svg" width="88" alt="LangChain" title="LangChain">
@@ -65,7 +71,7 @@ Je conçois aussi des **agents IA** avec **LangChain** et **LangGraph**, reliés
   <img src="./assets/logo-antigravity.svg" width="88" alt="Google Antigravity" title="Google Antigravity">
 </p>
 
-### Sécurité et qualité
+### Security and quality
 
 <p>
   <img src="./assets/logo-betterauth.svg" width="88" alt="Better Auth" title="Better Auth">
@@ -74,8 +80,8 @@ Je conçois aussi des **agents IA** avec **LangChain** et **LangGraph**, reliés
   <img src="./assets/logo-playwright.svg" width="88" alt="Playwright" title="Playwright">
 </p>
 
-## Code public
+## Public code
 
-- [MaliContraventions](https://github.com/ckan-cheick/MaliContraventions) : verbaliser, valider et payer en ligne les contraventions routières. Django, MySQL.
-- [DUGU-SUGU](https://github.com/ckan-cheick/DUGU-SUGU) : vendre et livrer les produits agricoles du Mali. React, Firebase.
-- [nestjs-auth-api](https://github.com/ckan-cheick/nestjs-auth-api) : une API d’authentification. NestJS.
+- [MaliContraventions](https://github.com/ckan-cheick/MaliContraventions): issue, validate and pay traffic fines online. Django, MySQL.
+- [DUGU-SUGU](https://github.com/ckan-cheick/DUGU-SUGU): sell and deliver farm produce from Mali. React, Firebase.
+- [nestjs-auth-api](https://github.com/ckan-cheick/nestjs-auth-api): an authentication API. NestJS.
