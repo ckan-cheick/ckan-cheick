@@ -1,8 +1,9 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banniere-nuit.svg">
-    <img alt="Cheicknè Kanouté, in letters standing in the dunes of the Sahara" src="./assets/banniere-jour.svg" width="880">
+    <img alt="Cheicknè Kanouté, in letters standing in the dunes of the Sahara. A milestone shows the number of profile views" src="./assets/banniere-jour.svg" width="880">
   </picture>
+  <img src="https://komarev.com/ghpvc/?username=ckan-cheick&style=pixel" width="1" height="1" alt="">
 </p>
 
 ## Who I am
@@ -78,12 +79,4 @@ I also build **AI agents** with **LangChain** and **LangGraph**, connected to re
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/logo-owasp-dark.svg"><img src="./assets/logo-owasp.svg" width="88" alt="OWASP" title="OWASP"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/logo-pest-dark.svg"><img src="./assets/logo-pest.svg" width="88" alt="Pest" title="Pest"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/logo-playwright-dark.svg"><img src="./assets/logo-playwright.svg" width="88" alt="Playwright" title="Playwright"></picture>
-</p>
-
-## Public code
-
-<p>
-  <a href="https://github.com/ckan-cheick/MaliContraventions"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-malicontraventions-dark.svg"><img src="./assets/repo-malicontraventions.svg" width="262" alt="MaliContraventions: issue, validate and pay traffic fines online. Django, MySQL"></picture></a>
-  <a href="https://github.com/ckan-cheick/DUGU-SUGU"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-dugu-sugu-dark.svg"><img src="./assets/repo-dugu-sugu.svg" width="262" alt="DUGU-SUGU: sell and deliver farm produce from Mali. React, Firebase"></picture></a>
-  <a href="https://github.com/ckan-cheick/nestjs-auth-api"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-nestjs-auth-api-dark.svg"><img src="./assets/repo-nestjs-auth-api.svg" width="262" alt="nestjs-auth-api: an API to sign users up and log them in. NestJS"></picture></a>
 </p>
