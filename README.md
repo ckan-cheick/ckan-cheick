@@ -54,11 +54,7 @@ Je conçois aussi des **agents IA** avec **LangChain** et **LangGraph**, reliés
   <img src="./assets/logo-langchain.svg" width="88" alt="LangChain" title="LangChain">
   <img src="./assets/logo-langgraph.svg" width="88" alt="LangGraph" title="LangGraph">
   <img src="./assets/logo-mcp.svg" width="88" alt="MCP" title="MCP">
-  <img src="./assets/logo-openrouter.svg" width="88" alt="OpenRouter" title="OpenRouter">
-  <img src="./assets/logo-gemini.svg" width="88" alt="Gemini" title="Gemini">
-  <img src="./assets/logo-groq.svg" width="88" alt="Groq" title="Groq">
   <img src="./assets/logo-huggingface.svg" width="88" alt="Hugging Face" title="Hugging Face">
-  <img src="./assets/logo-onnx.svg" width="88" alt="ONNX" title="ONNX">
 </p>
 
 <p>
