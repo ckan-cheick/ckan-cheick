@@ -5,9 +5,11 @@
   </picture>
 </p>
 
-**Je suis développeur full-stack à Bamako.** Je construis des applications web et mobiles pour le quotidien d’ici : une navigation GPS pensée pour Bamako, une boutique où l’on paie avec Wave ou Orange Money, une app qui transforme une vidéo de cuisine en recette grâce à l’IA.
+## Qui suis-je
 
-Je prends un projet en entier : l’interface, l’API, la base de données et la mise en production.
+Je suis **développeur full-stack et mobile** à Bamako, au Mali. Je construis des **plateformes SaaS**, des **applications mobiles** et des sites qui règlent des problèmes concrets : se repérer dans Bamako, vendre en ligne avec Wave ou Orange Money, gérer une agence de véhicules.
+
+Je conçois aussi des **agents IA** avec **LangChain** et **LangGraph**, reliés à de vrais outils grâce au protocole **MCP**. Je prends un projet en entier : l’architecture, l’API, l’interface et la mise en production.
 
 [Portfolio](https://cheickdev.vercel.app) · [TikTok](https://www.tiktok.com/@cheick.dev223)
 
@@ -49,8 +51,22 @@ Je prends un projet en entier : l’interface, l’API, la base de données et l
 ### IA et agents
 
 <p>
-  <img src="./assets/logo-claudecode.svg" width="88" alt="Claude Code" title="Claude Code">
+  <img src="./assets/logo-langchain.svg" width="88" alt="LangChain" title="LangChain">
+  <img src="./assets/logo-langgraph.svg" width="88" alt="LangGraph" title="LangGraph">
   <img src="./assets/logo-mcp.svg" width="88" alt="MCP" title="MCP">
+  <img src="./assets/logo-openrouter.svg" width="88" alt="OpenRouter" title="OpenRouter">
+  <img src="./assets/logo-gemini.svg" width="88" alt="Gemini" title="Gemini">
+  <img src="./assets/logo-groq.svg" width="88" alt="Groq" title="Groq">
+  <img src="./assets/logo-huggingface.svg" width="88" alt="Hugging Face" title="Hugging Face">
+  <img src="./assets/logo-onnx.svg" width="88" alt="ONNX" title="ONNX">
+</p>
+
+<p>
+  <img src="./assets/logo-claudecode.svg" width="88" alt="Claude Code" title="Claude Code">
+  <img src="./assets/logo-codex.svg" width="88" alt="Codex" title="Codex">
+  <img src="./assets/logo-cursor.svg" width="88" alt="Cursor" title="Cursor">
+  <img src="./assets/logo-copilot.svg" width="88" alt="GitHub Copilot" title="GitHub Copilot">
+  <img src="./assets/logo-antigravity.svg" width="88" alt="Google Antigravity" title="Google Antigravity">
 </p>
 
 ### Sécurité et qualité
